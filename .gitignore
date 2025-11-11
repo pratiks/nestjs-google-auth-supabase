@@ -1,0 +1,62 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+*.lcov
+.nyc_output
+
+# Production
+dist/
+build/
+*.local
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# NestJS - Compiled output
+backend/dist/
+backend/coverage/
+# Ignore compiled JS files only in dist/ (handled by dist/ above)
+# Allow source .js files if any exist (unlikely but safe)
+backend/node_modules/
+
+# Vue - Compiled output
+frontend/dist/
+frontend/**/*.js.map
+frontend/node_modules/
+frontend/.vite/
+frontend/coverage/
+
+# Supabase
+.supabase/
+
