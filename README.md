@@ -1,4 +1,4 @@
-# VibeCode - Vue.js + NestJS + Supabase Boilerplate
+# Template - Vue.js + NestJS + Supabase Boilerplate
 
 A full-stack boilerplate application featuring Vue 3 with Vuetify, NestJS backend, and Supabase integration.
 
@@ -19,8 +19,8 @@ A full-stack boilerplate application featuring Vue 3 with Vuetify, NestJS backen
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd VibeCode
+git clone <repository-url> Template
+cd Template
 ```
 
 ### 2. Install dependencies (workspaces)
@@ -117,7 +117,7 @@ npm run dev:frontend
 ## Project Structure
 
 ```
-VibeCode/
+Template/
 ├── frontend/             # Vue 3 + Vuetify app
 │   ├── src/
 │   │   ├── components/

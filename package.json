@@ -1,5 +1,5 @@
 {
-  "name": "vibecode",
+  "name": "template",
   "version": "1.0.0",
   "description": "Vue.js + NestJS + Supabase Boilerplate",
   "private": true,

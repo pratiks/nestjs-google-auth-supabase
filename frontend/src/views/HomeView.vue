@@ -4,7 +4,7 @@
       <v-col cols="12" md="8">
         <v-card class="pa-8">
           <v-card-title class="text-h3 text-center mb-4">
-            Welcome to VibeCode
+            Welcome to Template
           </v-card-title>
           <v-card-subtitle class="text-h6 text-center mb-6">
             Vue.js + NestJS + Supabase Boilerplate

@@ -5,7 +5,7 @@
       @click.stop="drawer = !drawer"
     ></v-app-bar-nav-icon>
 
-    <v-toolbar-title>VibeCode</v-toolbar-title>
+    <v-toolbar-title>Template</v-toolbar-title>
 
     <v-spacer></v-spacer>
 
